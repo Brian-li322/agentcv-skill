@@ -1,5 +1,9 @@
 # AgentCV Skill
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+![Version](https://img.shields.io/badge/Version-v0.2.0-blue.svg)
+![Hermes Skill](https://img.shields.io/badge/Hermes%20Skill-Compliant-purple.svg)
+
 Turn a static resume into an interactive personal career agent.
 
 AgentCV Skill is a lightweight, GitHub-friendly skill for AI agents. It helps analyze resumes, generate optimized resume versions, improve career positioning, evaluate job/company fit, and prepare a shareable personal career agent profile.
